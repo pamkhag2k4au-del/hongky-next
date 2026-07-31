@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200" role="img" aria-label="Logo Hồng Ký Mì Gia">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#a30f1b"/>
+      <stop offset="1" stop-color="#7a0a13"/>
+    </linearGradient>
+  </defs>
+  <circle cx="100" cy="100" r="96" fill="url(#g)" stroke="#e8b84b" stroke-width="5"/>
+  <circle cx="100" cy="100" r="84" fill="none" stroke="#e8b84b" stroke-width="1.5" opacity="0.6"/>
+  <!-- Bát mì -->
+  <path d="M52 96 q48 46 96 0 q-6 30 -48 30 q-42 0 -48 -30 z" fill="#f3e6c8"/>
+  <path d="M52 96 q48 46 96 0" fill="none" stroke="#caa23a" stroke-width="3"/>
+  <!-- Đũa -->
+  <rect x="118" y="40" width="6" height="64" rx="3" fill="#e8b84b" transform="rotate(18 121 72)"/>
+  <rect x="132" y="40" width="6" height="64" rx="3" fill="#e8b84b" transform="rotate(18 135 72)"/>
+  <!-- Sợi mì -->
+  <path d="M78 92 q-8 -34 14 -46" fill="none" stroke="#e0a93b" stroke-width="4" stroke-linecap="round"/>
+  <path d="M92 92 q-4 -40 18 -54" fill="none" stroke="#e0a93b" stroke-width="4" stroke-linecap="round"/>
+  <path d="M106 92 q2 -38 22 -50" fill="none" stroke="#e0a93b" stroke-width="4" stroke-linecap="round"/>
+  <!-- Text -->
+  <text x="100" y="150" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="30" font-weight="700" fill="#e8b84b" letter-spacing="2">HK</text>
+  <text x="100" y="174" text-anchor="middle" font-family="Georgia, serif" font-size="13" fill="#f3e6c8" letter-spacing="1">MÌ GIA</text>
+</svg>
